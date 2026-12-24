@@ -78,15 +78,7 @@ A collaborative coding platform with real-time communication and room-based coll
 
 ---
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=himanshu5848&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu5848&layout=compact&theme=dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=himanshu5848&theme=dark&hide_border=true)
-
----
 
 ## 🎯 My Goal
 
