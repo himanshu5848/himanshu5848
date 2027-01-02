@@ -61,9 +61,12 @@ A collaborative coding platform supporting real-time communication and room-base
 - Backend development with Python
 
 
+
 ## GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=himanshu5848&show_icons=true&hide_border=true&theme=default)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=himanshu5848&show_icons=true&hide_border=true&theme=default&include_all_commits=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu5848&layout=compact&hide_border=true&theme=default&langs_count=6" height="150" />
+</p>
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=himanshu5848&layout=compact&hide_border=true&theme=default)
 
